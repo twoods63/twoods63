@@ -1,0 +1,10 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: twoods63
+show: [languages, contributions, summary, streaks]
+count:
+  private: true
+  orgs: true
+look:
+  style: classic
+  color: github
+  background: none
