@@ -118,7 +118,7 @@
   <ellipse cx="20" cy="11.5" rx="4.2" ry="2.6" fill="url(#gloss)"/>
   <ellipse cx="41" cy="11.5" rx="4.2" ry="2.6" fill="url(#gloss)"/>
   <ellipse cx="62" cy="11.5" rx="4.2" ry="2.6" fill="url(#gloss)"/>
-  <text x="450" y="20" class="ui" font-size="13" text-anchor="middle" fill="#222">trinitywoods — neofetch</text>
+  <text x="450" y="20" class="ui" font-size="13" text-anchor="middle" fill="#222">trinitywoods — bash</text>
   <line x1="12" y1="30.5" x2="888" y2="30.5" stroke="#8c8c8c"/>
   <line x1="12" y1="31.5" x2="888" y2="31.5" stroke="#fff" stroke-opacity=".7"/>
 
